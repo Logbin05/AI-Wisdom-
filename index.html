@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Wisdom™ — Интеллектуальный Генератор Инсайтов</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,700;1,300&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="scanlines"></div>
+    <canvas id="particles"></canvas>
+    <div class="bar" id="bar"></div>
+
+    <div class="deco deco-tl"></div>
+    <div class="deco deco-tr"></div>
+    <div class="deco deco-bl"></div>
+    <div class="deco deco-br"></div>
+
+    <main>
+        <div class="badge">
+            <span class="badge-dot"></span>
+            Neural Content Engine · v4.2.0 · Active
+        </div>
+
+        <h1 class="title">
+            <span class="title-main" data-t="AI WISDOM™">AI WISDOM™</span>
+            <span class="title-sub">Интеллектуальная выборка продуктовых инсайтов</span>
+        </h1>
+
+        <div class="card-wrap">
+            <div class="card-glow"></div>
+            <div class="card">
+                <div class="cc cc-tl"></div>
+                <div class="cc cc-tr"></div>
+                <div class="cc cc-bl"></div>
+                <div class="cc cc-br"></div>
+
+                <div class="card-label">
+                    <span>◈ Обработанный инсайт</span>
+                </div>
+                <div class="card-num" id="num">01 / 18</div>
+
+                <p class="quote" id="qt">Инициализация нейронной сети...</p>
+
+                <div class="src-line">
+                    <span class="src-dot"></span>
+                    <span id="src">AI Wisdom™ Neural Engine · Загрузка</span>
+                    <button class="copy-btn" id="copyBtn">⎘ Скопировать</button>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn" id="btn">
+            <span class="btn-icon">⟳</span>
+            Показать новую мудрость
+        </button>
+        <p class="key-hint" id="keyHint">[ Space ] / [ → ] — следующая мудрость</p>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-v" id="s-total">18</span>
+                <span class="stat-l">Инсайтов в базе</span>
+            </div>
+            <div class="stat">
+                <span class="stat-v">99.7%</span>
+                <span class="stat-l">Точность модели</span>
+            </div>
+            <div class="stat">
+                <span class="stat-v" id="s-gen">1</span>
+                <span class="stat-l">Сгенерировано</span>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p class="f-main">
+            ◈ Алгоритм рандомизированного выбора контента на основе обученной модели (v1.0) · <em>Math.random()</em> · Powered by Caffeine &amp; Irony
+        </p>
+        <p class="f-sub">© 2025 AI Wisdom™ Inc. · Neural Engine 4.2 · Accuracy: 99.7%* · *данные не проверялись</p>
+    </footer>
+
+    <div class="egg" id="egg">
+        <span class="egg-label">◈ Системное раскрытие</span>
+        <p>За этим интерфейсом стоит <em>Math.random()</em>.<br>Технически — это тоже ИИ. Не говорите инвесторам.</p>
+    </div>
+
+    <script src="motion.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
